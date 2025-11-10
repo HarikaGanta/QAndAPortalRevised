@@ -1,0 +1,15 @@
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\obj\Debug\net9.0\QAndAPortal.DAL.csproj.AssemblyReference.cache
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\obj\Debug\net9.0\QAndAPortal.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\obj\Debug\net9.0\QAndAPortal.DAL.AssemblyInfoInputs.cache
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\obj\Debug\net9.0\QAndAPortal.DAL.AssemblyInfo.cs
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\obj\Debug\net9.0\QAndAPortal.DAL.csproj.CoreCompileInputs.cache
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\obj\Debug\net9.0\QAndAPortal.DAL.sourcelink.json
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\bin\Debug\net9.0\QAndAPortal.DAL.deps.json
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\bin\Debug\net9.0\QAndAPortal.DAL.runtimeconfig.json
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\bin\Debug\net9.0\QAndAPortal.DAL.dll
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\bin\Debug\net9.0\QAndAPortal.DAL.pdb
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\obj\Debug\net9.0\QAndAPortal.DAL.dll
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\obj\Debug\net9.0\refint\QAndAPortal.DAL.dll
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\obj\Debug\net9.0\QAndAPortal.DAL.pdb
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\obj\Debug\net9.0\QAndAPortal.DAL.genruntimeconfig.cache
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\DotNetPractise\AssignmentQAndA\QAPortal-3Tier\QAndAPortal.DAL\obj\Debug\net9.0\ref\QAndAPortal.DAL.dll
